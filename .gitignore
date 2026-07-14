@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+
+# builds / artifacts
+build/
+dist/
+results_local.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX (in case decks are ever added here)
+*.aux
+*.log
+*.nav
+*.snm
+*.toc
+*.out
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz

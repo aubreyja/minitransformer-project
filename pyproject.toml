@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minitransformer"
+version = "0.3.0"
+description = "MATH/DATA 412 - Linear Algebra for Data Science: semester-long mini-transformer project package"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "matplotlib>=3.5",
+    "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+# installed later in the course, when we start training (Module 3)
+train = ["torch>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["minitransformer*"]

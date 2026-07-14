@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Gradescope entry point: runs once per student submission.
+set -euo pipefail
+cd /autograder/source
+python3 run_tests.py /autograder/submission
